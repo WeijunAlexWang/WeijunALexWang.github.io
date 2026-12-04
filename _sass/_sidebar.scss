@@ -253,6 +253,13 @@
   }
 }
 
+.author__emails-sm {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25em 1em;
+  font-size: $type-size-5;
+}
+
 .author__urls_sm{
   padding: .25em;
   font-size: 1.75em;

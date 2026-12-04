@@ -1,6 +1,10 @@
 {% if page.author and site.data.authors[page.author] %}
   {% assign author = site.data.authors[page.author] %}{% else %}{% assign author = site.author %}
 {% endif %}
+{% assign hkust_gz_email = nil %}
+{% if page.url == '/' %}
+  {% assign hkust_gz_email = author.hkust_gz_email %}
+{% endif %}
 
 <div itemscope itemtype="http://schema.org/Person" class="profile_box">
 
@@ -29,7 +33,10 @@
         <li><a href="{{ author.uri }}"><i class="fas fa-fw fa-link" aria-hidden="true"></i> Website</a></li>
       {% endif %}
       {% if author.email %}
-        <li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> Email</a></li>
+        <li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> Email{% if hkust_gz_email %} (Tsinghua){% endif %}</a></li>
+      {% endif %}
+      {% if hkust_gz_email %}
+        <li><a href="mailto:{{ hkust_gz_email }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> Email (HKUST(GZ))</a></li>
       {% endif %}
       {% if author.keybase %}
         <li><a href="https://keybase.io/{{ author.keybase }}"><i class="fas fa-fw fa-key" aria-hidden="true"></i> Keybase</a></li>
@@ -123,8 +130,15 @@
       {% if author.uri %}
         <a href="{{ author.uri }}"><i class="fas fa-fw fa-link" aria-hidden="true"></i></a>
       {% endif %}
-      {% if author.email %}
-        <a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i></a>
+      {% if hkust_gz_email %}
+        <div class="author__emails-sm">
+          {% if author.email %}
+            <a href="mailto:{{ author.email }}" aria-label="Email (Tsinghua)"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> Tsinghua</a>
+          {% endif %}
+          <a href="mailto:{{ hkust_gz_email }}" aria-label="Email (HKUST(GZ))"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> HKUST(GZ)</a>
+        </div>
+      {% elsif author.email %}
+        <a href="mailto:{{ author.email }}" aria-label="Email"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i></a>
       {% endif %}
       {% if author.keybase %}
         <a href="https://keybase.io/{{ author.keybase }}"><i class="fas fa-fw fa-key" aria-hidden="true"></i></a>
