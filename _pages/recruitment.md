@@ -72,7 +72,7 @@ title: 招生与招聘
 
 ## 申请方式
 
-请将申请材料发送至 [{{ site.author.email }}](mailto:{{ site.author.email }})。邮件主题请按 `[PhD/MPhil/RA Application]-[Year of Enrollment]-[University]-[Name]` 填写，选择相应岗位，并填入预计入学或到岗年份、学校和姓名。
+请将申请材料发送至 [{{ site.author.hkust_gz_email }}](mailto:{{ site.author.hkust_gz_email }})。邮件主题请按 `[PhD/MPhil/RA Application]-[Year of Enrollment]-[University]-[Name]` 填写，选择相应岗位，并填入预计入学或到岗年份、学校和姓名。
 
 请在正文中说明申请岗位、预计开始时间和感兴趣的研究问题，结合一段科研或项目经历，谈谈你为什么想加入课题组。请随信附上简历、本科成绩单及硕士成绩单（如适用）。如有论文、项目主页或 GitHub 仓库，也欢迎附上链接。
 
