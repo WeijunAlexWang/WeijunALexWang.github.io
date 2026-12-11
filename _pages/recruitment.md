@@ -55,6 +55,8 @@ title: 招生与招聘
 
 - **智能体系统（Agent Systems）**。关注agent后训练和执行阶段的系统优化。系统性地研究AI在现实任务中的能力边界，并从系统设计视角推动这些边界更快地向前发展。我相信，在未来五年内，agent将成为各类专业工作的核心参与者。
 
+- **大模型推理系统（LLM Inference Systems）**。围绕推理引擎和 KV 缓存管理引擎开展软硬件协同设计。面向国产 AI 芯片开展适配，结合芯片的计算与存储架构优化推理调度和 KV 缓存的分配与复用。
+
 你可以在我的[论文列表]({{ '/publications/' | relative_url }})中找到相关工作，也可以阅读我的[研究陈述]({{ '/files/research_statement.pdf' | relative_url }})。
 
 ## 招生对象
