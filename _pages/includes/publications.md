@@ -85,8 +85,8 @@ Complete list: [Google Scholar](https://scholar.google.com/citations?view_op=lis
 - <a href="https://arxiv.org/abs/2603.19054"><span class="badge"><i class="fas fa-file-alt"></i> ECCV</span></a>(<span class="ccf-b">CCF-B</span>). Em-Garde: A Propose-Match Framework for Proactive Streaming Video Understanding.<br>
 Yikai Zheng, Xin Ding, Yifan Yang, Shiqi Jiang, Hao Wu, Qianxi Zhang, **Weijun Wang**, Ting Cao, Yunxin Liu, ECCV 2026<br>
 
-- <a href="https://arxiv.org/abs/2512.06443"><span class="badge"><i class="fas fa-users"></i> MobiSys</span></a> (<span class="ccf-b">CCF-B</span>). Vec-LUT: Vector Table Lookup for Parallel Ultra-Low-Bit LLM Inference on Edge Devices <span class="award">Best Paper Award Runner-UP</span><br>
-  Xiangyu Li<sup>†</sup>, Chengyu Yin<sup>†</sup>, **Weijun Wang**, Jianyu Wei, Ting Cao, Yunxin Liu, ACM MobiSys 2026.<br>
+- <a href="https://arxiv.org/abs/2512.06443"><span class="badge"><i class="fas fa-users"></i> MobiSys</span></a> (<span class="ccf-b">CCF-B</span>). Vec-LUT: Vector Table Lookup for Parallel Ultra-Low-Bit LLM Inference on Edge Devices<br>
+  Xiangyu Li<sup>†</sup>, Chengyu Yin<sup>†</sup>, **Weijun Wang**, Jianyu Wei, Ting Cao, Yunxin Liu, ACM MobiSys 2026. <span class="award">Best Paper Award Runner-UP</span><br>
 
 - <span class="badge"><i class="fas fa-book"></i> TMC</span> (<span class="ccf-a">CCF-A</span>, <span class="jcr">JCR Q1</span>). Efficient VLM Inference System with LoRA Adapters at the Edge.<br>
 **Weijun Wang**, Liang Mi, Jinghan Chen, Tianze Yu, Ting Cao, Yuanchun Li, Meng Li, Haipeng Dai, Guihai Chen, Yunxin Liu, IEEE TMC 2026.<br>
@@ -109,8 +109,8 @@ Yikai Zheng, Xin Ding, Yifan Yang, Shiqi Jiang, Hao Wu, Qianxi Zhang, **Weijun W
 - <span class="badge"><i class="fas fa-users"></i> IWQoS</span> (<span class="ccf-b">CCF-B</span>). WiPlan: Waypoint Planning for UAVs with Multiple Pan-Zoom Adjustable Cameras.<br>
   <u>Yanlong Huang<sup>†</sup></u>, **Weijun Wang<sup>†</sup>**, Tingting Yuan, Xiaoming Fu, IEEE/ACM IWQoS 2025.<br>
 
-- <span class="badge"><i class="fas fa-users"></i> ICPADS</span> (<span class="ccf-c">CCF-C</span>). Efficient LLM Edge Collaboration Deployment with LoRA. <span class="award">Best Student Paper Award</span><br>
-  Yang Xiao, Xin He, **Weijun Wang**, Jian Zhou, Fu Xiao, IEEE ICPADS 2025.<br>
+- <span class="badge"><i class="fas fa-users"></i> ICPADS</span> (<span class="ccf-c">CCF-C</span>). Efficient LLM Edge Collaboration Deployment with LoRA.<br>
+  Yang Xiao, Xin He, **Weijun Wang**, Jian Zhou, Fu Xiao, IEEE ICPADS 2025. <span class="award">Best Student Paper Award</span><br>
 
 - <span class="badge"><i class="fas fa-book"></i> TON</span> (<span class="ccf-a">CCF-A</span>, <span class="jcr">JCR Q1</span>). Bi-level Bandwidth Coordination for Multiple Video Inference at the Edge.<br>
   Haipeng Dai, Jinghan Chen, <u>Liang Mi</u>, **Weijun Wang\***, Yuanchun Li, Tingting Yuan, <u>Lin Sun</u>, Junlong Chen, Yuben Qu, Yunxin Liu, Xiaoming Fu, Guihai Chen, IEEE/ACM TON 2025.<br>
