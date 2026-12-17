@@ -54,6 +54,14 @@ Complete list: [Google Scholar](https://scholar.google.com/citations?view_op=lis
 
 ## Published
 
+### 2027
+
+- <span class="badge"><i class="fas fa-users"></i> INFOCOM</span> (<span class="ccf-a">CCF-A</span>). Anchor-Conditioned Data Enrichment for Label-Efficient On-Device Model Adaptation.<br>
+  Haihan Zhang, Jiaming Wang, **Weijun Wang\***, Chen Gong, Enze Yu, Sujin Hou, Yu Qiu, Xiaoming Fu, INFOCOM 2027.<br>
+
+- <a href="https://openreview.net/forum?id=Hm8hHTDcyZ"><span class="badge"><i class="fas fa-users"></i> ICLR</span></a> (<span class="ccf-a">CCF-A</span>). VITAL-RAG: Object-Level Context Allocation for Coding Agents.<br>
+  Zijian Lu, Yonghua Lu, MingCai Chen, Yiping Zuo, Xin He, **Weijun Wang**, Weibei Fan, ICLR 2027.<br>
+
 ### 2026
 
 - <a href="http://arxiv.org/abs/2602.09725"><span class="badge"><i class="fas fa-users"></i> SIGCOMM</span></a> (<span class="ccf-a">CCF-A</span>). Efficient Remote KV Cache Reuse with GPU-native Video Codec. <br>
@@ -114,32 +122,23 @@ Yikai Zheng, Xin Ding, Yifan Yang, Shiqi Jiang, Hao Wu, Qianxi Zhang, **Weijun W
   Rui Kong, Yuanchun Li, **Weijun Wang**, Linghe Kong, Yunxin Liu, IEEE TC 2025.<br>
 
 
-### 2024
-
-- <a href="http://arxiv.org/abs/2312.15740"><span class="badge"><i class="fas fa-users"></i> INFOCOM</span></a> (<span class="ccf-a">CCF-A</span>). BiSwift: Bandwidth Orchestrator for Multi-Stream Video Analytics on Edge.<br>
-  <u>Lin Sun<sup>†</sup></u>, **Weijun Wang<sup>†</sup>**, Tingting Yuan, <u>Liang Mi</u>, Haipeng Dai, Yunxin Liu, Xiaoming Fu, IEEE INFOCOM 2024.<br>
-
-- <a href="https://arxiv.org/pdf/2308.15030v4"><span class="badge"><i class="fas fa-users"></i> ACL</span></a> (<span class="ccf-a">CCF-A</span>). SwapMoE: Serving Off-the-shelf MoE-based Large Language Models with Tunable Memory Budget.<br>
-  Rui Kong, Yuanchun Li, Qingtian Feng, **Weijun Wang**, Xiaozhou Ye, Ye Ouyang, Linghe Kong, Yunxin Liu, ACL ACL 2024.<br>
-
-- <span class="badge"><i class="fas fa-book"></i> TMC</span> (<span class="ccf-a">CCF-A</span>, <span class="jcr">JCR Q1</span>). Joint Deployment of Truck-drone Systems for Camera-based Object Monitoring.<br>
-  <u>Lihao Wang<sup>†</sup></u>, **Weijun Wang<sup>†</sup>**, Haipeng Dai, Yuben Qu, Jiaqi Zheng, Rong Gu, Guihai Chen, Xiaoming Fu, IEEE TMC 2024.<br>
-
-- <a href="https://www.researchgate.net/publication/379527692_Accelerated_Neural_Enhancement_for_Video_Analytics_With_Video_Quality_Adaptation#fullTextFileContent"><span class="badge"><i class="fas fa-book"></i> TON</span></a> (<span class="ccf-a">CCF-A</span>, <span class="jcr">JCR Q1</span>). Accelerated Neural Enhancement for Video Analytics with Video Quality Adaptation.<br>
-  <u>Liang Mi<sup>†</sup></u>, Tingting Yuan<sup>†</sup>, **Weijun Wang\***, Haipeng Dai, <u>Lin Sun</u>, Jiaqi Zheng, Guihai Chen, Xiaoming Fu, IEEE/ACM TON 2024.<br>
-
-
 <details class="publications-archive" markdown="1">
-<summary><h3 id="2023-and-before">2023 and before</h3></summary>
+<summary><h3 id="2024-and-before">2024 and before</h3></summary>
 
 - <a href="https://github.com/WeijunAlexWang/wwj/tree/master/files/08737545.pdf"><span class="badge"><i class="fas fa-users"></i> INFOCOM</span></a> (<span class="ccf-a">CCF-A</span>). PANDA: Placement of Unmanned Aerial Vehicles Achieving 3D Directional Coverage.<br>
   **Weijun Wang**, Haipeng Dai, Chao Dong, Xiao Chen, Xiaoyu Wang, Guihai Chen, Wanchun Dou, IEEE INFOCOM 2019.<br>
+
+- <a href="http://arxiv.org/abs/2312.15740"><span class="badge"><i class="fas fa-users"></i> INFOCOM</span></a> (<span class="ccf-a">CCF-A</span>). BiSwift: Bandwidth Orchestrator for Multi-Stream Video Analytics on Edge.<br>
+  <u>Lin Sun<sup>†</sup></u>, **Weijun Wang<sup>†</sup>**, Tingting Yuan, <u>Liang Mi</u>, Haipeng Dai, Yunxin Liu, Xiaoming Fu, IEEE INFOCOM 2024.<br>
 
 - <a href="https://github.com/WeijunAlexWang/wwj/tree/master/files/INFOCOM2022.pdf"><span class="badge"><i class="fas fa-users"></i> INFOCOM</span></a> (<span class="ccf-a">CCF-A</span>). VSiM: Improving QoE Fairness for Video Streaming in Mobile Environments.<br>
   Yali Yuan<sup>†</sup>, **Weijun Wang<sup>†</sup>**, <u>Yuhan Wang</u>, Sripriya Srikant Adhatarao, Bangbang Ren, Kai Zheng, Xiaoming Fu, IEEE INFOCOM 2022.<br>
 
 - <a href="https://arxiv.org/abs/2301.08664"><span class="badge"><i class="fas fa-users"></i> INFOCOM</span></a> (<span class="ccf-a">CCF-A</span>). AccDecoder: Accelerated Decoding for Neural-enhanced Video Analytics.<br>
   Tingting Yuan<sup>†</sup>, <u>Liang Mi<sup>†</sup></u>, **Weijun Wang\***, Haipeng Dai, Xiaoming Fu, IEEE INFOCOM 2023.<br>
+
+- <a href="https://arxiv.org/pdf/2308.15030v4"><span class="badge"><i class="fas fa-users"></i> ACL</span></a> (<span class="ccf-a">CCF-A</span>). SwapMoE: Serving Off-the-shelf MoE-based Large Language Models with Tunable Memory Budget.<br>
+  Rui Kong, Yuanchun Li, Qingtian Feng, **Weijun Wang**, Xiaozhou Ye, Ye Ouyang, Linghe Kong, Yunxin Liu, ACL ACL 2024.<br>
 
 - <a href="https://github.com/WeijunAlexWang/wwj/tree/master/files/VISIT2019.pdf"><span class="badge"><i class="fas fa-users"></i> SECON</span></a> (<span class="ccf-b">CCF-B</span>). VISIT: Placement of Unmanned Aerial Vehicles for Anisotropic Monitoring Tasks.<br>
   **Weijun Wang**, Haipeng Dai, Chao Dong, Fu Xiao, Xiao Chen, Guihai Chen, IEEE SECON 2019.<br>
@@ -174,8 +173,14 @@ Yikai Zheng, Xin Ding, Yifan Yang, Shiqi Jiang, Hao Wu, Qianxi Zhang, **Weijun W
 - <span class="badge"><i class="fas fa-book"></i> TMC</span> (<span class="ccf-a">CCF-A</span>, <span class="jcr">JCR Q1</span>). Deployment of Unmanned Aerial Vehicles for Anisotropic Monitoring Tasks.<br>
   **Weijun Wang**, Haipeng Dai, Chao Dong, Fu Xiao, Jiaqi Zheng, Xiao Cheng, Guihai Chen, Xiaoming Fu, IEEE TMC 2022.<br>
 
+- <span class="badge"><i class="fas fa-book"></i> TMC</span> (<span class="ccf-a">CCF-A</span>, <span class="jcr">JCR Q1</span>). Joint Deployment of Truck-drone Systems for Camera-based Object Monitoring.<br>
+  <u>Lihao Wang<sup>†</sup></u>, **Weijun Wang<sup>†</sup>**, Haipeng Dai, Yuben Qu, Jiaqi Zheng, Rong Gu, Guihai Chen, Xiaoming Fu, IEEE TMC 2024.<br>
+
 - <a href="https://github.com/WeijunAlexWang/wwj/tree/master/files/TON2023_VSiM.pdf"><span class="badge"><i class="fas fa-book"></i> TON</span></a> (<span class="ccf-a">CCF-A</span>, <span class="jcr">JCR Q1</span>). Joint Optimization of QoE and Fairness for Adaptive Video Streaming in Heterogeneous Mobile Environments.<br>
   Yali Yuan<sup>†</sup>, **Weijun Wang<sup>†</sup>**, <u>Yuhan Wang</u>, Sripriya S. Adhatarao, Bangbang Ren, Kai Zheng, Xiaoming Fu, IEEE/ACM TON 2023.<br>
+
+- <a href="https://www.researchgate.net/publication/379527692_Accelerated_Neural_Enhancement_for_Video_Analytics_With_Video_Quality_Adaptation#fullTextFileContent"><span class="badge"><i class="fas fa-book"></i> TON</span></a> (<span class="ccf-a">CCF-A</span>, <span class="jcr">JCR Q1</span>). Accelerated Neural Enhancement for Video Analytics with Video Quality Adaptation.<br>
+  <u>Liang Mi<sup>†</sup></u>, Tingting Yuan<sup>†</sup>, **Weijun Wang\***, Haipeng Dai, <u>Lin Sun</u>, Jiaqi Zheng, Guihai Chen, Xiaoming Fu, IEEE/ACM TON 2024.<br>
 
 - <span class="badge"><i class="fas fa-book"></i> TON</span> (<span class="ccf-a">CCF-A</span>, <span class="jcr">JCR Q1</span>). SAFE: Service Availability via Failure Elimination Through VNF Scaling.<br>
   Rui Xia, Haipeng Dai, Jiaqi Zheng, Rong Gu, Xiaoyu Wang, **Weijun Wang**, Guihai Chen, IEEE/ACM TON 2023.<br>

@@ -1,4 +1,5 @@
 # 🔥 News
+- *12/2027*, ACDE was accepted to INFOCOM'27, and VITAL-RAG was accepted to ICLR'27. Congratulations to Hanhan and [Zijian](https://scholar.google.com/citations?user=92y6JNMAAAAJ&hl=zh-CN)! 🎉
 - *09/2026*, OxyGen was accepted by NeurIPS'26. Congratulations to [Xiangyu](https://xxxxyu.github.io/academic/) and all collaborators!
 - *08/2026*, VaLoRA journal version was accepted by IEEE TMC. Thanks to all collaborators!
 - *06/2026*, One paper was accepted to ECCV'26. Congratulations to [Yikai](https://github.com/YikaiZheng)! Vec-LUT was awarded by <span class="award">Best Paper Award Runner-UP</span> of MobiSys'26. Congratulations to [Xiangyu](https://xxxxyu.github.io/academic/)! 🎉
