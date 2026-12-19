@@ -10,9 +10,10 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a Postdoc at [AIoT Group](https://air.tsinghua.edu.cn/en/Research1/AI_IoT.htm), led by [Prof. Yunxin Liu](https://yunxinliu.github.io/), the Institute for AI Industry Research (AIR), Tsinghua University. 
-I also work very closely with [Prof. Ting Cao](https://tingcao952.github.io/), [Prof. Yuanchun Li](https://yuanchun-li.github.io/). 
-Before that, I received dual PhD degress from the University of Göttingen co-advised by [Prof. Xiaoming Fu](https://user.informatik.uni-goettingen.de/~fu/) and [Prof. Marcus Baum](https://scholar.google.de/citations?user=5SVQD3oAAAAJ&hl=de) and Nanjing University, co-advised by [Prof. Guihai Chen](https://cs.nju.edu.cn/gchen/) and [Prof. Haipeng Dai](https://cs.nju.edu.cn/daihp/).
+I am a postdoctoral researcher in [Prof. Yunxin Liu](https://yunxinliu.github.io/)’s [AIoT Group](https://air.tsinghua.edu.cn/en/Research1/AI_IoT.htm) at Tsinghua University’s Institute for AI Industry Research (AIR).
+I also work closely with Profs. [Ting Cao](https://tingcao952.github.io/) and [Yuanchun Li](https://yuanchun-li.github.io/).
+I earned PhD degrees from the University of Göttingen and Nanjing University.
+I was co-advised by Profs. [Xiaoming Fu](https://user.informatik.uni-goettingen.de/~fu/) and [Marcus Baum](https://scholar.google.de/citations?user=5SVQD3oAAAAJ&hl=de) at Göttingen and by Profs. [Guihai Chen](https://cs.nju.edu.cn/gchen/) and [Haipeng Dai](https://cs.nju.edu.cn/daihp/) at Nanjing University.
 
 <!--  <img src="{{ '/img/THUAIR.png' | relative_url }}" alt="THUAIR" height="2.8em" style="height:2.8em;width:auto;vertical-align:middle"/>. -->
 <!-- <img src="{{ '/img/UGoettingen.svg' | relative_url }}" alt="UGoettingen" height="2.1em" style="height:2.1em;width:auto;vertical-align:middle"/> --> 
