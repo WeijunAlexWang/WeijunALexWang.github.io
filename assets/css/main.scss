@@ -162,3 +162,19 @@ a:hover .badge {
     border: 1px solid #b8b8b8;
     background-color: #ffffed;
 }
+
+#reading-list {
+    scroll-margin-top: 1rem;
+}
+
+.reading-list > li + li {
+    margin-top: 0.65em;
+}
+
+.home-footer {
+    margin-top: 2.5rem;
+    padding: 1rem 0 2.5rem;
+    border-top: 1px solid $border-color;
+    color: mix($dark-gray, $gray, 60%);
+    font-size: 0.8rem;
+}
