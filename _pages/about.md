@@ -35,7 +35,7 @@ A few readings I recommend to my students.
 - [Time in the Chaos](https://pages.cs.wisc.edu/~sharonli/time-in-the-chaos.html) by Sharon Li (2026). Read this to choose questions that will outlast today’s AI tools and benchmarks.
 - [You and Your Research](https://tianyin.github.io/misc/you_and_your_research.pdf) by Richard Hamming (1986). Read it to think through which problems matter and where to start.
 - [Tips About Writing Systems Papers](https://www.linzhong.org/opinions/writing.html) by Lin Zhong (2015). Use it to make your paper’s contribution and evidence easy to find.
-- [Finding Your Advisor at Rice](https://www.linzhong.org/opinions/findingadvisor.html) by Lin Zhong (undated). Read this to assess how a prospective advisor mentors and how their group works.
+- [Find Your Advisors](https://www.linzhong.org/opinions/findingadvisor.html) by Lin Zhong (undated). Read this to assess how a prospective advisor mentors and how their group works.
 - [The Sciences of System Building](https://www.linzhong.org/opinions/sciencesofsystembuilding.html) by Lin Zhong (2016) ([companion slides, 2018](https://www.yecl.org/presentation/2018-08-weareartists.pdf)). See how building a prototype can test a research idea.
 - [Ph.D.s from the Faculty’s Perspective](https://cacm.acm.org/blogcacm/ph-d-s-from-the-facultys-perspective/) by Jason Hong (2012) ([print excerpt](https://john.cs.olemiss.edu/~hcc/researchMethods/notes/p10-hong.pdf)). Read this early in your PhD to learn how to take ownership of your research.
 {: .reading-list }
